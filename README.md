@@ -1,10 +1,10 @@
-# Personal Agentic Orchestration System
+# Agentic Orchestration Template
 
-This repository is a personal operating system for AI agents, skills, memory, orchestration, harnesses, and eval-driven self-improvement.
+This repository is a public starter template for building a personal operating system for AI agents, skills, memory, orchestration, harnesses, and eval-driven self-improvement.
 
 ## Goal
 
-Build a living system that can understand a task, choose the right skills and agents, execute the work, evaluate the result, and update knowledge over time.
+Help builders organize an evolving agentic system that can understand a task, choose the right skills and agents, execute the work, evaluate the result, and update knowledge over time.
 
 ## Core Loop
 
@@ -35,3 +35,15 @@ scripts/           Utilities for maintenance, parsing, indexing, and automation.
 
 Do not automate unclear thinking. First make the process visible, then make it repeatable, then make it autonomous.
 
+## How To Use This Template
+
+1. Create a new repository from this template.
+2. Replace the example memory files in `08_memory/` with your own working preferences.
+3. Add 5-10 real tasks to `06_harness/scenarios/`.
+4. Turn repeated workflows into skills in `03_skills/`.
+5. Convert failures into eval cases in `07_evals/`.
+6. Keep routing rules in `05_orchestration/` explicit and reviewable.
+
+## Public Example Note
+
+This repository contains example memory and decision files to show the intended structure. Before using it for private work, review `08_memory/` and replace placeholders with your own context.

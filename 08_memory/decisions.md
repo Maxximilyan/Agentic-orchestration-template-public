@@ -1,6 +1,6 @@
 # Decisions
 
-## 2026-06-04: Initial Repository Structure
+## Example: Initial Repository Structure
 
 Decision: Start with a document-first architecture for personal agentic orchestration.
 
@@ -9,7 +9,7 @@ Reasoning:
 - Skills, agents, routing, evals, and memory should be understandable and editable by the user.
 - Future code can be added after workflows become stable.
 
-## 2026-06-04: English As Project Language
+## Example: English As Project Language
 
 Decision: Use English for project documents, skills, agents, memory files, evals, and future system artifacts.
 

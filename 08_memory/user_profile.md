@@ -1,18 +1,20 @@
-# User Profile
+# Example User Profile
 
 ## Stable Facts
 
-- The user is building a personal AI agent orchestration system.
-- The system should include skills, knowledge, memory, orchestration, harnesses, and evals.
+- Replace this file with durable facts about the person or team using the system.
+- Keep facts stable, explicit, and useful for future task routing.
+- Avoid storing secrets, credentials, or sensitive personal information.
 
 ## Working Style
 
-- Prefers practical structure over abstract theory.
-- Wants a system that can grow over time.
-- Wants agents to understand which skills or roles to trigger for a task.
-- Wants the project knowledge base, skills, agents, evals, and system documents to be written in English.
+- Example: prefers practical structure over abstract theory.
+- Example: wants the system to grow gradually over time.
+- Example: wants agents to understand which skills or roles to trigger for a task.
+- Example: wants project knowledge, skills, agents, evals, and system documents written in English.
 
 ## Open Questions
 
 - Preferred runtime stack for future harnesses: Python, TypeScript, or both?
 - Which storage systems will be added first?
+- Which workflows repeat often enough to become skills?
