@@ -1,0 +1,37 @@
+# Personal Agentic Orchestration System
+
+This repository is a personal operating system for AI agents, skills, memory, orchestration, harnesses, and eval-driven self-improvement.
+
+## Goal
+
+Build a living system that can understand a task, choose the right skills and agents, execute the work, evaluate the result, and update knowledge over time.
+
+## Core Loop
+
+```text
+Task -> Routing -> Execution -> Evaluation -> Memory Update -> Skill Update
+```
+
+## Directory Map
+
+```text
+00_inbox/          Raw ideas, notes, links, prompts, and unprocessed systems.
+01_principles/     Operating principles, manifest, decision rules.
+02_knowledge/      Curated knowledge about agents, orchestration, memory, RAG, tools.
+03_skills/         Reusable capabilities with triggers, process, examples, and tests.
+04_agents/         Agent role definitions and responsibilities.
+05_orchestration/  Routing rules, task taxonomy, agent graphs, escalation logic.
+06_harness/        Scenario runners, fixtures, outputs, and test environments.
+07_evals/          Evaluation cases, rubrics, scorecards, regression tests.
+08_memory/         User profile, preferences, recurring patterns, decisions, corrections.
+09_projects/       Concrete projects that use the shared system.
+10_playground/     Experiments and prototypes.
+11_logs/           Run logs, decisions, observations, failures.
+12_references/     External articles, papers, frameworks, and saved resources.
+scripts/           Utilities for maintenance, parsing, indexing, and automation.
+```
+
+## First Principle
+
+Do not automate unclear thinking. First make the process visible, then make it repeatable, then make it autonomous.
+
